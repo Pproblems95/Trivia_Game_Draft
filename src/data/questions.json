@@ -1,0 +1,976 @@
+{
+  "version": 1,
+  "language": "es",
+  "categories": [
+    { "id": "astronomia", "name": "Astronomía" },
+    { "id": "tierra-oceanos", "name": "Tierra y océanos" },
+    { "id": "animales", "name": "Animales" },
+    { "id": "historia-lugares", "name": "Historia y lugares" },
+    { "id": "economia", "name": "Economía" },
+    { "id": "filosofia", "name": "Filosofía" },
+    { "id": "geografia", "name": "Geografía" },
+    { "id": "deportes", "name": "Deportes" }
+  ],
+  "questions": [
+    {
+      "id": "AST-001",
+      "category": "astronomia",
+      "difficulty": 1,
+      "question": "¿Qué planeta está más cerca del Sol?",
+      "options": ["Venus", "Mercurio", "Marte", "La Tierra"],
+      "answer": "Mercurio",
+      "explanation": "Mercurio es el planeta más cercano al Sol.",
+      "source": "https://science.nasa.gov/solar-system/planets/"
+    },
+    {
+      "id": "AST-002",
+      "category": "astronomia",
+      "difficulty": 1,
+      "question": "¿Qué planeta es nuestro hogar?",
+      "options": ["Marte", "Venus", "La Tierra", "Júpiter"],
+      "answer": "La Tierra",
+      "explanation": "La Tierra es el tercer planeta desde el Sol.",
+      "source": "https://science.nasa.gov/solar-system/planets/"
+    },
+    {
+      "id": "AST-003",
+      "category": "astronomia",
+      "difficulty": 1,
+      "question": "¿Cuál es el planeta más grande del sistema solar?",
+      "options": ["Saturno", "Júpiter", "Neptuno", "La Tierra"],
+      "answer": "Júpiter",
+      "explanation": "Júpiter es el planeta más grande de nuestro sistema solar.",
+      "source": "https://science.nasa.gov/solar-system/planets/"
+    },
+    {
+      "id": "AST-004",
+      "category": "astronomia",
+      "difficulty": 1,
+      "question": "¿A qué planeta suelen llamar el planeta rojo?",
+      "options": ["Marte", "Venus", "Mercurio", "Urano"],
+      "answer": "Marte",
+      "explanation": "Marte es conocido como el planeta rojo.",
+      "source": "https://science.nasa.gov/mars/facts/"
+    },
+    {
+      "id": "AST-005",
+      "category": "astronomia",
+      "difficulty": 2,
+      "question": "¿Cuál es el segundo planeta desde el Sol?",
+      "options": ["La Tierra", "Venus", "Marte", "Mercurio"],
+      "answer": "Venus",
+      "explanation": "El orden desde el Sol comienza con Mercurio y continúa con Venus.",
+      "source": "https://science.nasa.gov/solar-system/planets/"
+    },
+    {
+      "id": "AST-006",
+      "category": "astronomia",
+      "difficulty": 2,
+      "question": "¿Cuál es el planeta más lejano del Sol entre los ocho planetas?",
+      "options": ["Urano", "Saturno", "Neptuno", "Júpiter"],
+      "answer": "Neptuno",
+      "explanation": "Neptuno es el octavo planeta y el más distante del Sol.",
+      "source": "https://science.nasa.gov/solar-system/planets/"
+    },
+    {
+      "id": "AST-007",
+      "category": "astronomia",
+      "difficulty": 2,
+      "question": "¿Qué objeto fue reclasificado como planeta enano en 2006?",
+      "options": ["Ceres", "Plutón", "Europa", "Titán"],
+      "answer": "Plutón",
+      "explanation": "La Unión Astronómica Internacional reclasificó a Plutón como planeta enano en 2006.",
+      "source": "https://science.nasa.gov/solar-system/planets/"
+    },
+    {
+      "id": "AST-008",
+      "category": "astronomia",
+      "difficulty": 2,
+      "question": "¿Qué planeta es el cuarto desde el Sol?",
+      "options": ["Venus", "Marte", "Júpiter", "La Tierra"],
+      "answer": "Marte",
+      "explanation": "El orden es Mercurio, Venus, Tierra y Marte.",
+      "source": "https://science.nasa.gov/solar-system/planets/"
+    },
+    {
+      "id": "AST-009",
+      "category": "astronomia",
+      "difficulty": 3,
+      "question": "¿Cuánto dura aproximadamente un día en Júpiter?",
+      "options": ["9,9 horas", "24 horas", "12 días", "365 días"],
+      "answer": "9,9 horas",
+      "explanation": "Júpiter completa una rotación en aproximadamente 9,9 horas.",
+      "source": "https://science.nasa.gov/jupiter/jupiter-facts/"
+    },
+    {
+      "id": "AST-010",
+      "category": "astronomia",
+      "difficulty": 3,
+      "question": "¿Cuántas lunas grandes de Júpiter observó Galileo en 1610?",
+      "options": ["Dos", "Cuatro", "Seis", "Ocho"],
+      "answer": "Cuatro",
+      "explanation": "Io, Europa, Ganimedes y Calisto son las cuatro lunas galileanas.",
+      "source": "https://science.nasa.gov/jupiter/jupiter-facts/"
+    },
+    {
+      "id": "AST-011",
+      "category": "astronomia",
+      "difficulty": 3,
+      "question": "¿Qué planeta tiene una Gran Mancha Roja que es una tormenta gigantesca?",
+      "options": ["Marte", "Júpiter", "Saturno", "Neptuno"],
+      "answer": "Júpiter",
+      "explanation": "La Gran Mancha Roja de Júpiter es una tormenta mayor que la Tierra.",
+      "source": "https://science.nasa.gov/jupiter/jupiter-facts/"
+    },
+    {
+      "id": "AST-012",
+      "category": "astronomia",
+      "difficulty": 3,
+      "question": "¿Qué planeta tiene el día más corto del sistema solar?",
+      "options": ["Mercurio", "La Tierra", "Júpiter", "Neptuno"],
+      "answer": "Júpiter",
+      "explanation": "Júpiter rota una vez en aproximadamente 9,9 horas, el día más corto entre los planetas.",
+      "source": "https://science.nasa.gov/jupiter/jupiter-facts/"
+    },
+    {
+      "id": "TIE-001",
+      "category": "tierra-oceanos",
+      "difficulty": 1,
+      "question": "¿Qué parte de la superficie de la Tierra cubre el océano, aproximadamente?",
+      "options": ["Un cuarto", "Más del 70 %", "La mitad", "Menos del 10 %"],
+      "answer": "Más del 70 %",
+      "explanation": "El océano cubre más del 70 % de la superficie del planeta.",
+      "source": "https://oceanservice.noaa.gov/facts/oceanwater.html"
+    },
+    {
+      "id": "TIE-002",
+      "category": "tierra-oceanos",
+      "difficulty": 1,
+      "question": "¿En qué planeta hay agua líquida en la superficie?",
+      "options": ["La Tierra", "Júpiter", "Mercurio", "Venus"],
+      "answer": "La Tierra",
+      "explanation": "La Tierra es el único planeta de nuestro sistema solar conocido por tener agua líquida en la superficie.",
+      "source": "https://science.nasa.gov/earth/facts/"
+    },
+    {
+      "id": "TIE-003",
+      "category": "tierra-oceanos",
+      "difficulty": 1,
+      "question": "¿Qué estrella ilumina y calienta la Tierra?",
+      "options": ["Sirio", "El Sol", "Polaris", "Vega"],
+      "answer": "El Sol",
+      "explanation": "La Tierra orbita alrededor del Sol, que es su estrella.",
+      "source": "https://science.nasa.gov/earth/facts/"
+    },
+    {
+      "id": "TIE-004",
+      "category": "tierra-oceanos",
+      "difficulty": 1,
+      "question": "¿Qué planeta es el tercero desde el Sol?",
+      "options": ["Marte", "Venus", "La Tierra", "Mercurio"],
+      "answer": "La Tierra",
+      "explanation": "La Tierra ocupa el tercer lugar en el orden de los planetas desde el Sol.",
+      "source": "https://science.nasa.gov/solar-system/planets/"
+    },
+    {
+      "id": "TIE-005",
+      "category": "tierra-oceanos",
+      "difficulty": 2,
+      "question": "Aproximadamente, ¿qué porcentaje del agua de la Tierra está en los océanos?",
+      "options": ["25 %", "50 %", "70 %", "97 %"],
+      "answer": "97 %",
+      "explanation": "Según NOAA, cerca del 97 % del agua de la Tierra se encuentra en el océano.",
+      "source": "https://oceanservice.noaa.gov/facts/oceanwater.html"
+    },
+    {
+      "id": "TIE-006",
+      "category": "tierra-oceanos",
+      "difficulty": 2,
+      "question": "¿Qué característica de la Tierra ayuda a producir las estaciones?",
+      "options": ["La inclinación de su eje", "El tamaño de la Luna", "La forma de los continentes", "La velocidad de las nubes"],
+      "answer": "La inclinación de su eje",
+      "explanation": "La inclinación del eje terrestre hace que los hemisferios reciban distinta cantidad de luz solar a lo largo del año.",
+      "source": "https://science.nasa.gov/earth/facts/"
+    },
+    {
+      "id": "TIE-007",
+      "category": "tierra-oceanos",
+      "difficulty": 2,
+      "question": "¿Cuánto tarda aproximadamente la luz del Sol en llegar a la Tierra?",
+      "options": ["Ocho minutos", "Una hora", "Un día", "Un segundo"],
+      "answer": "Ocho minutos",
+      "explanation": "La luz solar tarda alrededor de ocho minutos en llegar a la Tierra.",
+      "source": "https://science.nasa.gov/earth/facts/"
+    },
+    {
+      "id": "TIE-008",
+      "category": "tierra-oceanos",
+      "difficulty": 2,
+      "question": "¿Cuánto dura aproximadamente una vuelta de la Tierra alrededor del Sol?",
+      "options": ["24 horas", "30 días", "365,25 días", "12 horas"],
+      "answer": "365,25 días",
+      "explanation": "La Tierra tarda unos 365,25 días en completar una órbita alrededor del Sol.",
+      "source": "https://science.nasa.gov/earth/facts/"
+    },
+    {
+      "id": "TIE-009",
+      "category": "tierra-oceanos",
+      "difficulty": 3,
+      "question": "¿Qué proporción del agua total del planeta es agua dulce, aproximadamente?",
+      "options": ["Menos del 1 %", "10 %", "25 %", "La mitad"],
+      "answer": "Menos del 1 %",
+      "explanation": "NOAA indica que menos del 1 % del agua de la Tierra es dulce.",
+      "source": "https://oceanservice.noaa.gov/facts/oceanwater.html"
+    },
+    {
+      "id": "TIE-010",
+      "category": "tierra-oceanos",
+      "difficulty": 3,
+      "question": "¿Cuál es la inclinación aproximada del eje terrestre respecto al plano de su órbita?",
+      "options": ["3 grados", "12 grados", "23,4 grados", "45 grados"],
+      "answer": "23,4 grados",
+      "explanation": "La inclinación del eje terrestre es de aproximadamente 23,4 grados.",
+      "source": "https://science.nasa.gov/earth/facts/"
+    },
+    {
+      "id": "TIE-011",
+      "category": "tierra-oceanos",
+      "difficulty": 3,
+      "question": "¿Cuál es el nombre de la unidad que equivale a la distancia media entre la Tierra y el Sol?",
+      "options": ["Año luz", "Unidad astronómica", "Pársec", "Kilopársec"],
+      "answer": "Unidad astronómica",
+      "explanation": "Una unidad astronómica se define como la distancia media entre la Tierra y el Sol.",
+      "source": "https://science.nasa.gov/earth/facts/"
+    },
+    {
+      "id": "TIE-012",
+      "category": "tierra-oceanos",
+      "difficulty": 3,
+      "question": "¿Cuántos kilómetros cúbicos de agua hay aproximadamente en los océanos, según NOAA?",
+      "options": ["1,335 millones", "13,35 millones", "133 mil", "13,35 mil millones"],
+      "answer": "1,335 millones",
+      "explanation": "NOAA estima que el volumen de agua oceánica es de unos 1.335 millones de kilómetros cúbicos.",
+      "source": "https://oceanservice.noaa.gov/facts/oceanwater.html"
+    },
+    {
+      "id": "ANI-001",
+      "category": "animales",
+      "difficulty": 1,
+      "question": "¿Cuál es el animal más grande que se conoce que haya vivido en la Tierra?",
+      "options": ["El elefante africano", "La ballena azul", "El tiburón blanco", "La jirafa"],
+      "answer": "La ballena azul",
+      "explanation": "La ballena azul es el animal más grande conocido que ha vivido en nuestro planeta.",
+      "source": "https://www.fisheries.noaa.gov/species/blue-whale"
+    },
+    {
+      "id": "ANI-002",
+      "category": "animales",
+      "difficulty": 1,
+      "question": "¿Qué comen principalmente las ballenas azules?",
+      "options": ["Krill", "Algas", "Focas", "Medusas"],
+      "answer": "Krill",
+      "explanation": "Las ballenas azules se alimentan casi exclusivamente de krill.",
+      "source": "https://www.fisheries.noaa.gov/species/blue-whale"
+    },
+    {
+      "id": "ANI-003",
+      "category": "animales",
+      "difficulty": 1,
+      "question": "¿Qué tipo de animal es la tortuga verde marina?",
+      "options": ["Mamífero", "Reptil", "Anfibio", "Pez"],
+      "answer": "Reptil",
+      "explanation": "La tortuga verde marina pertenece al grupo de los reptiles.",
+      "source": "https://www.nationalgeographic.com/animals/reptiles/facts/green-sea-turtle"
+    },
+    {
+      "id": "ANI-004",
+      "category": "animales",
+      "difficulty": 1,
+      "question": "¿En qué ambiente vive la tortuga verde marina?",
+      "options": ["En aguas tropicales y subtropicales", "En los desiertos", "En cuevas de montaña", "En lagos congelados"],
+      "answer": "En aguas tropicales y subtropicales",
+      "explanation": "Habita aguas costeras tropicales y subtropicales de todo el mundo.",
+      "source": "https://www.nationalgeographic.com/animals/reptiles/facts/green-sea-turtle"
+    },
+    {
+      "id": "ANI-005",
+      "category": "animales",
+      "difficulty": 2,
+      "question": "¿En qué océano no suelen encontrarse las ballenas azules?",
+      "options": ["Atlántico", "Pacífico", "Índico", "Ártico"],
+      "answer": "Ártico",
+      "explanation": "NOAA señala que las ballenas azules se encuentran en todos los océanos excepto el Ártico.",
+      "source": "https://www.fisheries.noaa.gov/species/blue-whale"
+    },
+    {
+      "id": "ANI-006",
+      "category": "animales",
+      "difficulty": 2,
+      "question": "¿Por qué se llama tortuga verde a esta especie?",
+      "options": ["Por el color de su piel", "Por el color de sus huevos", "Por su caparazón, que siempre es verde", "Por las algas que lleva encima"],
+      "answer": "Por el color de su piel",
+      "explanation": "Su nombre se refiere al tono verdoso de la piel, no al color de su caparazón.",
+      "source": "https://www.nationalgeographic.com/animals/reptiles/facts/green-sea-turtle"
+    },
+    {
+      "id": "ANI-007",
+      "category": "animales",
+      "difficulty": 2,
+      "question": "¿Qué usan las ballenas barbadas para filtrar el alimento del agua?",
+      "options": ["Barbas", "Dientes huecos", "Pinzas", "Branquias"],
+      "answer": "Barbas",
+      "explanation": "Las placas de barbas funcionan como un filtro que retiene el krill mientras expulsan el agua.",
+      "source": "https://www.fisheries.noaa.gov/species/blue-whale"
+    },
+    {
+      "id": "ANI-008",
+      "category": "animales",
+      "difficulty": 2,
+      "question": "¿Qué comen las tortugas verdes adultas principalmente?",
+      "options": ["Hierbas marinas y algas", "Peces grandes", "Frutas de árboles", "Cangrejos exclusivamente"],
+      "answer": "Hierbas marinas y algas",
+      "explanation": "Las tortugas verdes adultas son herbívoras y comen hierbas marinas y algas.",
+      "source": "https://www.nationalgeographic.com/animals/reptiles/facts/green-sea-turtle"
+    },
+    {
+      "id": "ANI-009",
+      "category": "animales",
+      "difficulty": 3,
+      "question": "¿Cuántas subespecies de ballena azul se reconocen actualmente?",
+      "options": ["Dos", "Tres", "Cinco", "Ocho"],
+      "answer": "Cinco",
+      "explanation": "NOAA indica que actualmente se reconocen cinco subespecies de ballena azul.",
+      "source": "https://www.fisheries.noaa.gov/species/blue-whale"
+    },
+    {
+      "id": "ANI-010",
+      "category": "animales",
+      "difficulty": 3,
+      "question": "¿Cuántos huevos puede poner una tortuga verde en una puesta, aproximadamente?",
+      "options": ["Entre 10 y 20", "Entre 30 y 50", "Entre 100 y 200", "Más de 1.000"],
+      "answer": "Entre 100 y 200",
+      "explanation": "National Geographic indica que una puesta puede contener de 100 a 200 huevos.",
+      "source": "https://www.nationalgeographic.com/animals/reptiles/facts/green-sea-turtle"
+    },
+    {
+      "id": "ANI-011",
+      "category": "animales",
+      "difficulty": 3,
+      "question": "¿Qué riesgo importante enfrentan las ballenas azules por la actividad humana?",
+      "options": ["Choques con barcos y enredos en artes de pesca", "Pérdida de plumas", "Ataques de osos polares en tierra", "Contaminación por polen"],
+      "answer": "Choques con barcos y enredos en artes de pesca",
+      "explanation": "NOAA enumera los choques con embarcaciones y los enredos en equipos de pesca entre sus principales amenazas actuales.",
+      "source": "https://www.fisheries.noaa.gov/species/blue-whale"
+    },
+    {
+      "id": "ANI-012",
+      "category": "animales",
+      "difficulty": 3,
+      "question": "¿Qué nombre recibe el grupo de animales al que pertenecen las ballenas azules?",
+      "options": ["Cetáceos", "Marsupiales", "Roedores", "Pinnípedos"],
+      "answer": "Cetáceos",
+      "explanation": "Las ballenas azules son cetáceos y pertenecen al grupo de las ballenas barbadas.",
+      "source": "https://www.fisheries.noaa.gov/species/blue-whale"
+    },
+    {
+      "id": "HIS-001",
+      "category": "historia-lugares",
+      "difficulty": 1,
+      "question": "¿En qué país se encuentra Machu Picchu?",
+      "options": ["Bolivia", "Perú", "Chile", "Ecuador"],
+      "answer": "Perú",
+      "explanation": "Machu Picchu es un asentamiento inca situado en los Andes peruanos.",
+      "source": "https://www.worldhistory.org/Machu_Picchu/"
+    },
+    {
+      "id": "HIS-002",
+      "category": "historia-lugares",
+      "difficulty": 1,
+      "question": "¿A qué civilización pertenece Machu Picchu?",
+      "options": ["Maya", "Inca", "Romana", "Egipcia"],
+      "answer": "Inca",
+      "explanation": "Machu Picchu fue un asentamiento de la civilización inca.",
+      "source": "https://www.worldhistory.org/Machu_Picchu/"
+    },
+    {
+      "id": "HIS-003",
+      "category": "historia-lugares",
+      "difficulty": 1,
+      "question": "¿En qué país está Stonehenge?",
+      "options": ["Francia", "Inglaterra", "Irlanda", "Italia"],
+      "answer": "Inglaterra",
+      "explanation": "Stonehenge se encuentra en la llanura de Salisbury, en el sur de Inglaterra.",
+      "source": "https://www.worldhistory.org/Stonehenge/"
+    },
+    {
+      "id": "HIS-004",
+      "category": "historia-lugares",
+      "difficulty": 1,
+      "question": "¿Qué artista pintó la Mona Lisa?",
+      "options": ["Miguel Ángel", "Leonardo da Vinci", "Rafael", "Sandro Botticelli"],
+      "answer": "Leonardo da Vinci",
+      "explanation": "La Mona Lisa es una de las obras más conocidas de Leonardo da Vinci.",
+      "source": "https://www.worldhistory.org/Leonardo_da_Vinci/"
+    },
+    {
+      "id": "HIS-005",
+      "category": "historia-lugares",
+      "difficulty": 2,
+      "question": "¿Qué explorador hizo famosa la redescubierta de Machu Picchu en 1911?",
+      "options": ["Marco Polo", "Hiram Bingham", "James Cook", "Francisco Pizarro"],
+      "answer": "Hiram Bingham",
+      "explanation": "Hiram Bingham llegó al sitio en 1911; las comunidades locales ya conocían el lugar.",
+      "source": "https://www.worldhistory.org/Machu_Picchu/"
+    },
+    {
+      "id": "HIS-006",
+      "category": "historia-lugares",
+      "difficulty": 2,
+      "question": "¿En qué siglo se fundó Machu Picchu, aproximadamente?",
+      "options": ["Siglo X", "Siglo XIII", "Siglo XV", "Siglo XVIII"],
+      "answer": "Siglo XV",
+      "explanation": "La fuente sitúa su fundación alrededor de 1450, a mediados del siglo XV.",
+      "source": "https://www.worldhistory.org/Machu_Picchu/"
+    },
+    {
+      "id": "HIS-007",
+      "category": "historia-lugares",
+      "difficulty": 2,
+      "question": "¿En qué periodo comenzó la construcción del primer monumento de Stonehenge?",
+      "options": ["Alrededor de 3100 a. C.", "Alrededor de 500 a. C.", "Alrededor de 100 d. C.", "Alrededor de 1200 d. C."],
+      "answer": "Alrededor de 3100 a. C.",
+      "explanation": "La primera estructura del sitio se inició aproximadamente en 3100 a. C.",
+      "source": "https://www.worldhistory.org/Stonehenge/"
+    },
+    {
+      "id": "HIS-008",
+      "category": "historia-lugares",
+      "difficulty": 2,
+      "question": "¿En qué región de Italia nació Leonardo da Vinci?",
+      "options": ["Cerca de Florencia", "Cerca de Venecia", "En Sicilia", "En Roma"],
+      "answer": "Cerca de Florencia",
+      "explanation": "Leonardo nació en Vinci, cerca de Florencia, en Italia.",
+      "source": "https://www.worldhistory.org/Leonardo_da_Vinci/"
+    },
+    {
+      "id": "HIS-009",
+      "category": "historia-lugares",
+      "difficulty": 3,
+      "question": "¿De qué zona de Gales procedían las piedras azules de Stonehenge?",
+      "options": ["Las colinas de Preseli", "Las montañas de Snowdon", "La isla de Anglesey", "El valle de Glamorgan"],
+      "answer": "Las colinas de Preseli",
+      "explanation": "Las piedras azules de Stonehenge proceden de las colinas de Preseli, en el suroeste de Gales.",
+      "source": "https://www.worldhistory.org/Stonehenge/"
+    },
+    {
+      "id": "HIS-010",
+      "category": "historia-lugares",
+      "difficulty": 3,
+      "question": "¿Qué significa el nombre Machu Picchu, aproximadamente?",
+      "options": ["Montaña sagrada", "Colina vieja", "Ciudad del Sol", "Valle escondido"],
+      "answer": "Colina vieja",
+      "explanation": "Machu Picchu se traduce como «colina vieja».",
+      "source": "https://www.worldhistory.org/Machu_Picchu/"
+    },
+    {
+      "id": "HIS-011",
+      "category": "historia-lugares",
+      "difficulty": 3,
+      "question": "¿Qué otra profesión, además de artista, tuvo Leonardo da Vinci?",
+      "options": ["Ingeniero", "Navegante vikingo", "Emperador", "Astronauta"],
+      "answer": "Ingeniero",
+      "explanation": "Leonardo fue artista, arquitecto, ingeniero y científico.",
+      "source": "https://www.worldhistory.org/Leonardo_da_Vinci/"
+    },
+    {
+      "id": "HIS-012",
+      "category": "historia-lugares",
+      "difficulty": 3,
+      "question": "¿Con qué fenómeno solar se alineaba la entrada noreste de Stonehenge?",
+      "options": ["El amanecer del solsticio de verano", "El mediodía de cada luna llena", "El amanecer de cada equinoccio", "El atardecer del solsticio de verano"],
+      "answer": "El amanecer del solsticio de verano",
+      "explanation": "Se cree que la entrada noreste se alineaba con el amanecer del solsticio de verano y el atardecer del solsticio de invierno.",
+      "source": "https://www.worldhistory.org/Stonehenge/"
+    },
+    {
+      "id": "ECO-001",
+      "category": "economia",
+      "difficulty": 1,
+      "question": "¿Qué significan las siglas PIB?",
+      "options": ["Producto Interno Bruto", "Precio Internacional Básico", "Plan de Inversión Bancaria", "Producción Industrial Balanceada"],
+      "answer": "Producto Interno Bruto",
+      "explanation": "El PIB mide el valor monetario de los bienes y servicios finales producidos en un país durante un periodo.",
+      "source": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/gross-domestic-product-gdp"
+    },
+    {
+      "id": "ECO-002",
+      "category": "economia",
+      "difficulty": 1,
+      "question": "¿Qué describe la inflación?",
+      "options": ["El aumento general de los precios con el tiempo", "La reducción del número de tiendas", "El aumento de la producción de un solo producto", "El valor de una moneda en una fotografía"],
+      "answer": "El aumento general de los precios con el tiempo",
+      "explanation": "El FMI define la inflación como la tasa a la que aumentan los precios durante un periodo.",
+      "source": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/inflation"
+    },
+    {
+      "id": "ECO-003",
+      "category": "economia",
+      "difficulty": 1,
+      "question": "¿Qué índice suele utilizarse para medir los cambios en los precios que pagan los consumidores?",
+      "options": ["Índice de Precios al Consumidor", "Índice de Lluvias Anuales", "Registro de Empresas Nuevas", "Índice de Salarios Deportivos"],
+      "answer": "Índice de Precios al Consumidor",
+      "explanation": "El Índice de Precios al Consumidor, conocido como CPI en inglés, mide los cambios de los precios de una cesta de consumo.",
+      "source": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/inflation"
+    },
+    {
+      "id": "ECO-004",
+      "category": "economia",
+      "difficulty": 1,
+      "question": "¿Cuál de estos elementos forma parte del PIB de un país?",
+      "options": ["Bienes y servicios finales producidos en ese país", "Todas las tareas domésticas no remuneradas", "Solo los productos importados", "El dinero guardado en cada hogar"],
+      "answer": "Bienes y servicios finales producidos en ese país",
+      "explanation": "El PIB contabiliza el valor monetario de los bienes y servicios finales producidos dentro de las fronteras de un país.",
+      "source": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/gross-domestic-product-gdp"
+    },
+    {
+      "id": "ECO-005",
+      "category": "economia",
+      "difficulty": 2,
+      "question": "¿Qué mide el PIB de un país: la producción de sus residentes en cualquier lugar o la producción dentro de sus fronteras?",
+      "options": ["La producción dentro de sus fronteras", "Solo la producción de sus ciudadanos en el extranjero", "Solo las ventas de empresas públicas", "La riqueza personal de sus habitantes"],
+      "answer": "La producción dentro de sus fronteras",
+      "explanation": "El PIB cuenta la producción que ocurre dentro de las fronteras del país, sin importar quién sea el dueño de la empresa.",
+      "source": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/gross-domestic-product-gdp"
+    },
+    {
+      "id": "ECO-006",
+      "category": "economia",
+      "difficulty": 2,
+      "question": "¿A qué precios se calcula el PIB nominal?",
+      "options": ["A los precios actuales del periodo", "A los precios fijados hace cien años", "A precios idénticos en todos los países", "A precios que excluyen todos los servicios"],
+      "answer": "A los precios actuales del periodo",
+      "explanation": "El PIB nominal se registra usando los precios vigentes en el periodo medido.",
+      "source": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/gross-domestic-product-gdp"
+    },
+    {
+      "id": "ECO-007",
+      "category": "economia",
+      "difficulty": 2,
+      "question": "¿Por qué se ajusta el PIB nominal para calcular el PIB real?",
+      "options": ["Para tener en cuenta los cambios de precios", "Para contar solo los productos agrícolas", "Para eliminar las exportaciones", "Para medir la población"],
+      "answer": "Para tener en cuenta los cambios de precios",
+      "explanation": "El PIB real ajusta el PIB nominal por inflación para comparar la producción entre periodos a precios constantes.",
+      "source": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/gross-domestic-product-gdp"
+    },
+    {
+      "id": "ECO-008",
+      "category": "economia",
+      "difficulty": 2,
+      "question": "Si los precios suben más rápido que los ingresos, ¿qué suele pasar con el poder adquisitivo?",
+      "options": ["Disminuye", "Se duplica automáticamente", "No puede cambiar", "Se convierte en PIB"],
+      "answer": "Disminuye",
+      "explanation": "Cuando los ingresos no aumentan al ritmo de los precios, las personas pueden comprar menos con sus ingresos.",
+      "source": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/inflation"
+    },
+    {
+      "id": "ECO-009",
+      "category": "economia",
+      "difficulty": 3,
+      "question": "¿Cuál de estas actividades queda fuera del cálculo habitual del PIB?",
+      "options": ["El trabajo doméstico no remunerado", "La educación pública", "La producción de alimentos para la venta", "Los servicios de una empresa"],
+      "answer": "El trabajo doméstico no remunerado",
+      "explanation": "El artículo del FMI señala que el trabajo no remunerado, como las tareas del hogar, se excluye del PIB.",
+      "source": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/gross-domestic-product-gdp"
+    },
+    {
+      "id": "ECO-010",
+      "category": "economia",
+      "difficulty": 3,
+      "question": "¿Qué conjunto nombra los tres enfoques teóricos para calcular el PIB?",
+      "options": ["Producción, gasto e ingreso", "Población, territorio y clima", "Ahorro, deuda y comercio", "Importación, exportación y turismo"],
+      "answer": "Producción, gasto e ingreso",
+      "explanation": "El FMI describe los enfoques de producción, gasto e ingreso para medir el PIB.",
+      "source": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/gross-domestic-product-gdp"
+    },
+    {
+      "id": "ECO-011",
+      "category": "economia",
+      "difficulty": 3,
+      "question": "¿Qué limitación importante tiene el PIB como indicador?",
+      "options": ["No mide por sí solo el bienestar general", "No puede incluir servicios", "Solo puede calcularse cada diez años", "Mide directamente la felicidad de cada persona"],
+      "answer": "No mide por sí solo el bienestar general",
+      "explanation": "El FMI advierte que el PIB no es una medida del bienestar general ni del nivel de vida por sí solo.",
+      "source": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/gross-domestic-product-gdp"
+    },
+    {
+      "id": "ECO-012",
+      "category": "economia",
+      "difficulty": 3,
+      "question": "¿Qué significa deflación?",
+      "options": ["Una caída general de los precios", "Un aumento de precios durante un año", "Un impuesto sobre productos importados", "Un aumento automático de los salarios"],
+      "answer": "Una caída general de los precios",
+      "explanation": "La deflación es una disminución general de los precios; el FMI señala que puede hacer que algunas personas retrasen sus compras.",
+      "source": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/inflation"
+    },
+    {
+      "id": "FIL-001",
+      "category": "filosofia",
+      "difficulty": 1,
+      "question": "¿Quién fue el maestro de Platón?",
+      "options": ["Sócrates", "Aristóteles", "Zenón de Citio", "Heráclito"],
+      "answer": "Sócrates",
+      "explanation": "Platón fue alumno de Sócrates y más tarde maestro de Aristóteles.",
+      "source": "https://iep.utm.edu/plato/"
+    },
+    {
+      "id": "FIL-002",
+      "category": "filosofia",
+      "difficulty": 1,
+      "question": "¿Quién enseñó al joven Alejandro Magno?",
+      "options": ["Aristóteles", "Sócrates", "Platón", "Zenón de Citio"],
+      "answer": "Aristóteles",
+      "explanation": "Aristóteles trabajó como tutor de Alejandro, hijo del rey Filipo de Macedonia.",
+      "source": "https://iep.utm.edu/aristotle/"
+    },
+    {
+      "id": "FIL-003",
+      "category": "filosofia",
+      "difficulty": 1,
+      "question": "¿En qué ciudad vivió y conversó Sócrates con las personas?",
+      "options": ["Atenas", "Roma", "Alejandría", "Esparta"],
+      "answer": "Atenas",
+      "explanation": "Sócrates pasó sus días en el ágora de Atenas conversando y haciendo preguntas.",
+      "source": "https://iep.utm.edu/socrates/"
+    },
+    {
+      "id": "FIL-004",
+      "category": "filosofia",
+      "difficulty": 1,
+      "question": "¿Qué filósofo fundó la escuela estoica?",
+      "options": ["Zenón de Citio", "Platón", "Aristóteles", "Pitágoras"],
+      "answer": "Zenón de Citio",
+      "explanation": "El estoicismo fue fundado en Atenas por Zenón de Citio alrededor del año 300 a. C.",
+      "source": "https://iep.utm.edu/stoicism/"
+    },
+    {
+      "id": "FIL-005",
+      "category": "filosofia",
+      "difficulty": 2,
+      "question": "¿Qué filósofo griego es conocido por enseñar mediante preguntas y respuestas?",
+      "options": ["Sócrates", "Epicuro", "Zenón de Citio", "Diógenes"],
+      "answer": "Sócrates",
+      "explanation": "Sócrates es conocido por el método socrático de pregunta y respuesta.",
+      "source": "https://iep.utm.edu/socrates/"
+    },
+    {
+      "id": "FIL-006",
+      "category": "filosofia",
+      "difficulty": 2,
+      "question": "¿Cómo se llamaba la escuela que Aristóteles fundó en Atenas?",
+      "options": ["El Liceo", "La Stoa Poikile", "La Academia de Alejandría", "El Jardín"],
+      "answer": "El Liceo",
+      "explanation": "Aristóteles fundó su escuela en edificios del Liceo de Atenas.",
+      "source": "https://iep.utm.edu/aristotle/"
+    },
+    {
+      "id": "FIL-007",
+      "category": "filosofia",
+      "difficulty": 2,
+      "question": "¿Qué tipo de obras escribió Platón, muchas de ellas con Sócrates como personaje?",
+      "options": ["Diálogos", "Novelas de aventuras", "Mapas geográficos", "Tratados de medicina moderna"],
+      "answer": "Diálogos",
+      "explanation": "Platón escribió diálogos filosóficos en los que Sócrates suele aparecer como personaje principal.",
+      "source": "https://iep.utm.edu/plato/"
+    },
+    {
+      "id": "FIL-008",
+      "category": "filosofia",
+      "difficulty": 2,
+      "question": "¿Qué filósofo antiguo no dejó sus ideas por escrito?",
+      "options": ["Sócrates", "Aristóteles", "Platón", "Epicuro"],
+      "answer": "Sócrates",
+      "explanation": "Sócrates no escribió sus ideas; gran parte de lo que sabemos de él viene de otros autores, como Platón.",
+      "source": "https://iep.utm.edu/socrates/"
+    },
+    {
+      "id": "FIL-009",
+      "category": "filosofia",
+      "difficulty": 3,
+      "question": "¿Cuál es una de las obras más famosas de Platón?",
+      "options": ["La República", "La Eneida", "La Odisea", "Ética a Nicómaco"],
+      "answer": "La República",
+      "explanation": "La República es considerada la obra más famosa de Platón.",
+      "source": "https://iep.utm.edu/plato/"
+    },
+    {
+      "id": "FIL-010",
+      "category": "filosofia",
+      "difficulty": 3,
+      "question": "¿Cuántos años estudió Aristóteles en la Academia de Platón, aproximadamente?",
+      "options": ["20 años", "5 años", "40 años", "1 año"],
+      "answer": "20 años",
+      "explanation": "La Internet Encyclopedia of Philosophy indica que Aristóteles estudió con Platón durante veinte años.",
+      "source": "https://iep.utm.edu/aristotle/"
+    },
+    {
+      "id": "FIL-011",
+      "category": "filosofia",
+      "difficulty": 3,
+      "question": "¿De dónde viene el nombre «estoicismo»?",
+      "options": ["De la Stoa Poikile, un pórtico pintado de Atenas", "De una montaña de Roma", "De una isla del mar Egeo", "De un antiguo estadio olímpico"],
+      "answer": "De la Stoa Poikile, un pórtico pintado de Atenas",
+      "explanation": "Los primeros estoicos enseñaban en la Stoa Poikile, o pórtico pintado, de Atenas.",
+      "source": "https://iep.utm.edu/stoicism/"
+    },
+    {
+      "id": "FIL-012",
+      "category": "filosofia",
+      "difficulty": 3,
+      "question": "Según los estoicos, ¿qué es necesario y suficiente para alcanzar la felicidad entendida como una vida plena?",
+      "options": ["Practicar la virtud", "Tener muchas posesiones", "Evitar toda conversación", "Vivir en una ciudad grande"],
+      "answer": "Practicar la virtud",
+      "explanation": "La introducción de la IEP describe la práctica de la virtud como necesaria y suficiente para la felicidad estoica.",
+      "source": "https://iep.utm.edu/stoicism/"
+    },
+    {
+      "id": "GEO-001",
+      "category": "geografia",
+      "difficulty": 1,
+      "question": "¿Qué línea imaginaria divide la Tierra en hemisferio norte y hemisferio sur?",
+      "options": ["El ecuador", "El meridiano de Greenwich", "El trópico de Cáncer", "El círculo polar ártico"],
+      "answer": "El ecuador",
+      "explanation": "El ecuador está a 0 grados de latitud y divide la Tierra en hemisferios norte y sur.",
+      "source": "https://education.nationalgeographic.org/resource/equator/"
+    },
+    {
+      "id": "GEO-002",
+      "category": "geografia",
+      "difficulty": 1,
+      "question": "¿Qué indica la latitud?",
+      "options": ["La distancia al norte o al sur del ecuador", "La distancia al este o al oeste de Greenwich", "La profundidad de un océano", "La altura de una montaña"],
+      "answer": "La distancia al norte o al sur del ecuador",
+      "explanation": "La latitud se mide al norte o al sur del ecuador.",
+      "source": "https://oceanservice.noaa.gov/facts/latitude.html"
+    },
+    {
+      "id": "GEO-003",
+      "category": "geografia",
+      "difficulty": 1,
+      "question": "¿Qué indica la longitud geográfica?",
+      "options": ["La distancia al este o al oeste del meridiano de origen", "La distancia al norte o al sur del ecuador", "La altura sobre el nivel del mar", "La cantidad de lluvia de un lugar"],
+      "answer": "La distancia al este o al oeste del meridiano de origen",
+      "explanation": "La longitud mide posiciones al este o al oeste del meridiano principal.",
+      "source": "https://education.nationalgeographic.org/resource/longitude/"
+    },
+    {
+      "id": "GEO-004",
+      "category": "geografia",
+      "difficulty": 1,
+      "question": "¿Qué país atraviesa el meridiano de longitud cero en Greenwich?",
+      "options": ["Inglaterra", "Perú", "Japón", "Egipto"],
+      "answer": "Inglaterra",
+      "explanation": "El meridiano de longitud cero pasa por Greenwich, en Inglaterra.",
+      "source": "https://education.nationalgeographic.org/resource/longitude/"
+    },
+    {
+      "id": "GEO-005",
+      "category": "geografia",
+      "difficulty": 2,
+      "question": "¿Cuántos grados de latitud tiene el ecuador?",
+      "options": ["0 grados", "23 grados", "45 grados", "90 grados"],
+      "answer": "0 grados",
+      "explanation": "El ecuador es la línea de latitud 0 grados.",
+      "source": "https://oceanservice.noaa.gov/facts/latitude.html"
+    },
+    {
+      "id": "GEO-006",
+      "category": "geografia",
+      "difficulty": 2,
+      "question": "¿A cuántos grados de longitud se encuentra el antimeridiano?",
+      "options": ["180 grados", "90 grados", "45 grados", "0 grados"],
+      "answer": "180 grados",
+      "explanation": "El antimeridiano está a 180 grados del meridiano principal y sirve de base para la Línea Internacional de Cambio de Fecha.",
+      "source": "https://education.nationalgeographic.org/resource/longitude/"
+    },
+    {
+      "id": "GEO-007",
+      "category": "geografia",
+      "difficulty": 2,
+      "question": "¿Cuánto mide aproximadamente la circunferencia de la Tierra en el ecuador?",
+      "options": ["40.075 kilómetros", "12.756 kilómetros", "111 kilómetros", "4.000 kilómetros"],
+      "answer": "40.075 kilómetros",
+      "explanation": "National Geographic indica que la circunferencia terrestre en el ecuador es de aproximadamente 40.075 kilómetros.",
+      "source": "https://education.nationalgeographic.org/resource/equator/"
+    },
+    {
+      "id": "GEO-008",
+      "category": "geografia",
+      "difficulty": 2,
+      "question": "¿Cómo se llaman también las líneas de latitud?",
+      "options": ["Paralelos", "Meridianos", "Trópicos horarios", "Coordenadas verticales"],
+      "answer": "Paralelos",
+      "explanation": "Las líneas de latitud también reciben el nombre de paralelos porque corren paralelas al ecuador.",
+      "source": "https://oceanservice.noaa.gov/facts/latitude.html"
+    },
+    {
+      "id": "GEO-009",
+      "category": "geografia",
+      "difficulty": 3,
+      "question": "¿Qué ocurre con todos los meridianos de longitud al llegar a los polos?",
+      "options": ["Se encuentran", "Se vuelven paralelos al ecuador", "Desaparecen a los 60 grados", "Se convierten en líneas de latitud"],
+      "answer": "Se encuentran",
+      "explanation": "Los meridianos de longitud convergen en el polo norte y el polo sur.",
+      "source": "https://education.nationalgeographic.org/resource/longitude/"
+    },
+    {
+      "id": "GEO-010",
+      "category": "geografia",
+      "difficulty": 3,
+      "question": "¿Cuántos grados abarca la longitud alrededor de la Tierra?",
+      "options": ["360 grados", "180 grados", "90 grados", "24 grados"],
+      "answer": "360 grados",
+      "explanation": "La distancia angular alrededor de la Tierra se divide en 360 grados de longitud.",
+      "source": "https://education.nationalgeographic.org/resource/longitude/"
+    },
+    {
+      "id": "GEO-011",
+      "category": "geografia",
+      "difficulty": 3,
+      "question": "¿A qué velocidad gira la superficie terrestre en el ecuador, aproximadamente?",
+      "options": ["1.670 kilómetros por hora", "111 kilómetros por hora", "360 kilómetros por hora", "40.075 kilómetros por hora"],
+      "answer": "1.670 kilómetros por hora",
+      "explanation": "National Geographic estima que la velocidad de giro en el ecuador es de unos 1.670 kilómetros por hora.",
+      "source": "https://education.nationalgeographic.org/resource/equator/"
+    },
+    {
+      "id": "GEO-012",
+      "category": "geografia",
+      "difficulty": 3,
+      "question": "¿Qué dos datos se combinan para formar coordenadas geográficas en un mapa?",
+      "options": ["Latitud y longitud", "Altitud y temperatura", "Lluvia y presión", "Velocidad y distancia"],
+      "answer": "Latitud y longitud",
+      "explanation": "La intersección de un paralelo de latitud y un meridiano de longitud permite ubicar coordenadas sobre la Tierra.",
+      "source": "https://education.nationalgeographic.org/resource/longitude/"
+    },
+    {
+      "id": "DEP-001",
+      "category": "deportes",
+      "difficulty": 1,
+      "question": "¿En qué ciudad se celebró la primera maratón olímpica de los Juegos modernos?",
+      "options": ["Atenas", "Londres", "Roma", "París"],
+      "answer": "Atenas",
+      "explanation": "La maratón se incluyó en los Juegos de Atenas de 1896 para celebrar la historia de la antigua Grecia.",
+      "source": "https://worldathletics.org/disciplines/road-running/marathon"
+    },
+    {
+      "id": "DEP-002",
+      "category": "deportes",
+      "difficulty": 1,
+      "question": "¿Cuál es la distancia oficial de una maratón?",
+      "options": ["42,195 kilómetros", "40 kilómetros", "21 kilómetros", "50 kilómetros"],
+      "answer": "42,195 kilómetros",
+      "explanation": "La distancia de 42,195 kilómetros quedó estandarizada en 1921.",
+      "source": "https://worldathletics.org/disciplines/road-running/marathon"
+    },
+    {
+      "id": "DEP-003",
+      "category": "deportes",
+      "difficulty": 1,
+      "question": "¿En qué ciudad se celebró la maratón olímpica femenina inaugural de 1984?",
+      "options": ["Los Ángeles", "Atenas", "Londres", "Sídney"],
+      "answer": "Los Ángeles",
+      "explanation": "La primera maratón olímpica femenina se celebró en los Juegos de Los Ángeles de 1984.",
+      "source": "https://worldathletics.org/disciplines/road-running/marathon"
+    },
+    {
+      "id": "DEP-004",
+      "category": "deportes",
+      "difficulty": 1,
+      "question": "¿Qué atleta ganó la primera maratón olímpica femenina?",
+      "options": ["Joan Benoit", "Abebe Bikila", "Paula Radcliffe", "Wilma Rudolph"],
+      "answer": "Joan Benoit",
+      "explanation": "Joan Benoit, de Estados Unidos, ganó el título inaugural en Los Ángeles 1984.",
+      "source": "https://worldathletics.org/disciplines/road-running/marathon"
+    },
+    {
+      "id": "DEP-005",
+      "category": "deportes",
+      "difficulty": 2,
+      "question": "¿En qué año se estandarizó la distancia actual de la maratón?",
+      "options": ["1921", "1896", "1908", "1984"],
+      "answer": "1921",
+      "explanation": "La distancia de 26 millas y 385 yardas, equivalente a 42,195 kilómetros, se estandarizó en 1921.",
+      "source": "https://worldathletics.org/disciplines/road-running/marathon"
+    },
+    {
+      "id": "DEP-006",
+      "category": "deportes",
+      "difficulty": 2,
+      "question": "¿En qué Juegos Olímpicos se amplió la distancia de la maratón a 26 millas?",
+      "options": ["Londres 1908", "Atenas 1896", "Roma 1960", "Los Ángeles 1984"],
+      "answer": "Londres 1908",
+      "explanation": "La distancia se amplió en los Juegos Olímpicos de Londres de 1908.",
+      "source": "https://worldathletics.org/disciplines/road-running/marathon"
+    },
+    {
+      "id": "DEP-007",
+      "category": "deportes",
+      "difficulty": 2,
+      "question": "¿De qué país era Abebe Bikila, campeón olímpico de maratón en 1960 y 1964?",
+      "options": ["Etiopía", "Kenia", "Grecia", "Japón"],
+      "answer": "Etiopía",
+      "explanation": "Abebe Bikila era un corredor etíope que ganó el oro olímpico en Roma 1960 y defendió el título cuatro años después.",
+      "source": "https://worldathletics.org/disciplines/road-running/marathon"
+    },
+    {
+      "id": "DEP-008",
+      "category": "deportes",
+      "difficulty": 2,
+      "question": "¿Cuántos kilómetros medía aproximadamente la maratón de los Juegos de Atenas de 1896?",
+      "options": ["40 kilómetros", "42,195 kilómetros", "26 kilómetros", "50 kilómetros"],
+      "answer": "40 kilómetros",
+      "explanation": "La carrera ideada para Atenas 1896 se corrió sobre una distancia de unos 40 kilómetros.",
+      "source": "https://worldathletics.org/disciplines/road-running/marathon"
+    },
+    {
+      "id": "DEP-009",
+      "category": "deportes",
+      "difficulty": 3,
+      "question": "¿Qué distancia en millas y yardas corresponde a una maratón estandarizada?",
+      "options": ["26 millas y 385 yardas", "26 millas exactas", "25 millas y 385 yardas", "27 millas y 185 yardas"],
+      "answer": "26 millas y 385 yardas",
+      "explanation": "La distancia oficial equivale a 26 millas y 385 yardas, o 42,195 kilómetros.",
+      "source": "https://worldathletics.org/disciplines/road-running/marathon"
+    },
+    {
+      "id": "DEP-010",
+      "category": "deportes",
+      "difficulty": 3,
+      "question": "Según la leyenda que dio nombre a la maratón, ¿entre qué lugares corrió el mensajero griego?",
+      "options": ["Desde Maratón hasta Atenas", "Desde Esparta hasta Roma", "Desde Atenas hasta Olimpia", "Desde Tebas hasta Corinto"],
+      "answer": "Desde Maratón hasta Atenas",
+      "explanation": "World Athletics relata la leyenda del soldado que corrió desde la batalla de Maratón hasta Atenas para anunciar la victoria.",
+      "source": "https://worldathletics.org/disciplines/road-running/marathon"
+    },
+    {
+      "id": "DEP-011",
+      "category": "deportes",
+      "difficulty": 3,
+      "question": "¿Quién fue el primer hombre en defender con éxito el título olímpico de maratón?",
+      "options": ["Abebe Bikila", "Eliud Kipchoge", "Emil Zátopek", "Paavo Nurmi"],
+      "answer": "Abebe Bikila",
+      "explanation": "Abebe Bikila ganó en Roma 1960 y volvió a ganar el título cuatro años después.",
+      "source": "https://worldathletics.org/disciplines/road-running/marathon"
+    },
+    {
+      "id": "DEP-012",
+      "category": "deportes",
+      "difficulty": 3,
+      "question": "¿Por qué se ajustó la salida de la maratón olímpica de 1908 para añadir 385 yardas?",
+      "options": ["Para que se viera desde el Vivero Real de Windsor y terminara frente a la reina", "Para pasar por un estadio nuevo", "Para rodear un lago", "Para igualar la longitud de una carrera de caballos"],
+      "answer": "Para que se viera desde el Vivero Real de Windsor y terminara frente a la reina",
+      "explanation": "La línea de salida se retrasó para que la carrera se pudiera ver desde el Vivero Real de Windsor y acabara frente a la reina Alexandra.",
+      "source": "https://worldathletics.org/disciplines/road-running/marathon"
+    }
+  ]
+}
